@@ -1,17 +1,24 @@
 # Unholy Prism
 
-Форк [PrismLauncher](https://github.com/PrismLauncher/PrismLauncher) с офлайн-аккаунтами, кастомными темами и котиками.
+A fork of [PrismLauncher](https://github.com/PrismLauncher/PrismLauncher) with offline accounts, custom themes and cats.
 
-## Возможности
+## Features
 
-- **Offline-аккаунты Minecraft** — без обязательного входа через Microsoft
-- **Темы оформления**: Ocean Blue (по умолчанию), Yellow, Black+Yellow
-- **Коты на главном экране** (catpacks)
-- Скачивание версий Minecraft и Java
-- Русская локализация
-- Кастомная иконка приложения
+- **Offline Minecraft accounts** — no mandatory Microsoft login
+- **Themes**: Ocean Blue (default), Yellow, Black+Yellow
+- **Cats on the home screen** (catpacks)
+- Minecraft and Java version downloading
+- Russian localization
+- Custom application icon
 
-## Сборка
+## Downloads
+
+Prebuilt binaries are attached to the [latest release](https://github.com/Eluzaridze/UnholyPrism/releases):
+
+- **Linux**: `Unholy_Prism-x86_64.AppImage`
+- **Windows**: `UnholyPrism-Windows.zip` (exe + all required DLLs) or the standalone `unholyprism.exe`
+
+## Building
 
 ### Linux
 
@@ -20,9 +27,9 @@ cmake -B build -G Ninja -DLauncher_QT_VERSION_MAJOR=6
 cmake --build build
 ```
 
-### Windows (cross-compile из Linux)
+### Windows (cross-compile from Linux)
 
-Требуются MinGW-w64 и Qt6 для Windows (MSYS2-пакеты).
+Requires MinGW-w64 and Qt6 for Windows (MSYS2 packages).
 
 ```bash
 cmake -B build-windows -G Ninja \
@@ -32,8 +39,10 @@ cmake -B build-windows -G Ninja \
 cmake --build build-windows
 ```
 
-Готовый `.exe` собирается в `build-windows/`.
+The ready `.exe` is built into `build-windows/`.
 
-## Лицензия
+Additional docs and migration notes live in [`docs/`](docs/).
 
-GPL-3.0 — как и у PrismLauncher.
+## License
+
+GPL-3.0 — same as PrismLauncher.
