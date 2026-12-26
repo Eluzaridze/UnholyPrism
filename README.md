@@ -13,6 +13,23 @@ It keeps all the good parts of PrismLauncher and adds offline accounts, custom t
 - Russian localization
 - Custom application icon
 
+## Quick install (Linux, terminal)
+
+One command — downloads and installs Unholy Prism into your system (`~/.local/bin`, desktop entry and icon included):
+
+```bash
+curl -sL https://raw.githubusercontent.com/Eluzaridze/UnholyPrism/main/install.sh | bash
+```
+
+Or via git clone:
+
+```bash
+git clone --depth 1 https://github.com/Eluzaridze/UnholyPrism.git /tmp/unholyprism-install
+bash /tmp/unholyprism-install/install.sh
+```
+
+After installation run `unholyprism` or find "Unholy Prism" in your application menu.
+
 ## Download & Install
 
 Prebuilt binaries are attached to the [latest release](https://github.com/Eluzaridze/UnholyPrism/releases/latest).
