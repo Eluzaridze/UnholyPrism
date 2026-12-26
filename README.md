@@ -1,35 +1,62 @@
 # Unholy Prism
 
-A fork of [PrismLauncher](https://github.com/PrismLauncher/PrismLauncher) with offline accounts, custom themes and cats.
+**Unholy Prism** is a fork of [PrismLauncher](https://github.com/PrismLauncher/PrismLauncher) — a free and open-source Minecraft instance manager.
+
+It keeps all the good parts of PrismLauncher and adds offline accounts, custom themes and cats on the home screen.
 
 ## Features
 
-- **Offline Minecraft accounts** — no mandatory Microsoft login
-- **Themes**: Ocean Blue (default), Yellow, Black+Yellow
+- **Offline Minecraft accounts** — no mandatory Microsoft login, play with a local profile
+- **Custom themes**: Ocean Blue (default), Yellow, Black+Yellow
 - **Cats on the home screen** (catpacks)
-- Minecraft and Java version downloading
+- Download Minecraft and Java versions directly from the launcher
 - Russian localization
 - Custom application icon
 
-## Downloads
+## Download & Install
 
-Prebuilt binaries are attached to the [latest release](https://github.com/Eluzaridze/UnholyPrism/releases):
+Prebuilt binaries are attached to the [latest release](https://github.com/Eluzaridze/UnholyPrism/releases/latest).
 
-- **Linux**: `Unholy_Prism-x86_64.AppImage`
-- **Windows**: `UnholyPrism-Windows.zip` (exe + all required DLLs) or the standalone `unholyprism.exe`
+### Linux (AppImage)
 
-## Building
+1. Download `Unholy_Prism-x86_64.AppImage`.
+2. Make it executable:
+
+   ```bash
+   chmod +x Unholy_Prism-x86_64.AppImage
+   ```
+
+3. Run it:
+
+   ```bash
+   ./Unholy_Prism-x86_64.AppImage
+   ```
+
+The AppImage is self-contained — all Qt libraries are bundled inside.
+
+### Windows (single-file exe)
+
+1. Download `unholyprism.exe`.
+2. Just run it. On start it extracts all required files (Qt libraries, plugins) to `%TEMP%\UnholyPrism\` and then launches the launcher automatically. **No zip, no additional files needed.**
+
+> The launcher itself needs Java to start Minecraft instances. Unholy Prism can download a compatible Java version automatically when you add an instance.
+
+## Building from source
 
 ### Linux
+
+Requirements: CMake, Ninja, Qt 6.8+, a C++23 compiler, JDK 8+.
 
 ```bash
 cmake -B build -G Ninja -DLauncher_QT_VERSION_MAJOR=6
 cmake --build build
 ```
 
+The binary is built as `build/unholyprism`.
+
 ### Windows (cross-compile from Linux)
 
-Requires MinGW-w64 and Qt6 for Windows (MSYS2 packages).
+Requirements: MinGW-w64, Qt 6 for Windows (MSYS2 packages), the supplied toolchain file `cmake/mingw-msys2-toolchain.cmake`.
 
 ```bash
 cmake -B build-windows -G Ninja \
@@ -39,10 +66,15 @@ cmake -B build-windows -G Ninja \
 cmake --build build-windows
 ```
 
-The ready `.exe` is built into `build-windows/`.
+The ready executable is built as `build-windows/unholyprism.exe`.
 
-Additional docs and migration notes live in [`docs/`](docs/).
+## Project structure
+
+- `launcher/` — application source code
+- `program_info/` — branding, icons, desktop and Metainfo files
+- `cmake/` — build scripts and the MinGW toolchain file
+- `docs/` — additional documentation and migration notes
 
 ## License
 
-GPL-3.0 — same as PrismLauncher.
+GPL-3.0 — same as PrismLauncher. See `LICENSE`.
