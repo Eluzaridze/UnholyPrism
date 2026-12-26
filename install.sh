@@ -1,0 +1,59 @@
+#!/usr/bin/env bash
+# Unholy Prism installer (Linux, x86_64)
+# Usage: curl -sL https://raw.githubusercontent.com/Eluzaridze/UnholyPrism/main/install.sh | bash
+set -euo pipefail
+
+APP_NAME="unholyprism"
+BASE_URL="https://github.com/Eluzaridze/UnholyPrism"
+APP_IMAGE_URL="$BASE_URL/releases/latest/download/Unholy_Prism-x86_64.AppImage"
+ICON_URL="$BASE_URL/raw/main/program_info/org.unholyprism.UnholyPrism_256.png"
+
+INSTALL_DIR="$HOME/.local/bin"
+DESKTOP_DIR="$HOME/.local/share/applications"
+THEME_DIR="$HOME/.local/share/icons/hicolor"
+ICON_DIR="$THEME_DIR/256x256/apps"
+TMP_FILE="/tmp/unholyprism-install.AppImage"
+
+echo "=== Unholy Prism installer ==="
+
+# Check architecture
+ARCH=$(uname -m)
+if [ "$ARCH" != "x86_64" ]; then
+    echo "Error: unsupported architecture: $ARCH (x86_64 only)" >&2
+    exit 1
+fi
+
+# 1. Download AppImage
+echo "[1/4] Downloading Unholy Prism..."
+curl -fL --retry 3 -o "$TMP_FILE" "$APP_IMAGE_URL"
+
+# 2. Install the binary
+echo "[2/4] Installing to $INSTALL_DIR ..."
+mkdir -p "$INSTALL_DIR"
+mv -f "$TMP_FILE" "$INSTALL_DIR/$APP_NAME"
+chmod +x "$INSTALL_DIR/$APP_NAME"
+
+# 3. Desktop entry + icon
+echo "[3/4] Installing desktop entry and icon..."
+mkdir -p "$DESKTOP_DIR" "$ICON_DIR"
+cat > "$DESKTOP_DIR/org.unholyprism.UnholyPrism.desktop" << 'DESKTOP'
+[Desktop Entry]
+Name=Unholy Prism
+Comment=Minecraft instance manager
+Exec=unholyprism
+Icon=org.unholyprism.UnholyPrism
+Type=Application
+Categories=Game;
+Terminal=false
+DESKTOP
+curl -fsSL --retry 3 -o "$ICON_DIR/org.unholyprism.UnholyPrism.png" "$ICON_URL"
+
+# 4. Update caches
+echo "[4/4] Updating caches..."
+update-desktop-database "$DESKTOP_DIR" 2>/dev/null || true
+gtk-update-icon-cache "$THEME_DIR" 2>/dev/null || true
+
+echo ""
+echo "✅ Unholy Prism installed successfully!"
+echo "   Run it with:  unholyprism"
+echo "   Or find \"Unholy Prism\" in your application menu."
