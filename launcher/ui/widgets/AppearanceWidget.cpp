@@ -213,10 +213,23 @@ void AppearanceWidget::loadThemeSettings()
 
     const QString currentTheme = settings->get("ApplicationTheme").toString();
     auto themes = APPLICATION->themeManager()->getValidApplicationThemes();
+    // Country flag for built-in and QSS themes (custom JSON themes set "flag" in theme.json)
+    static const QHash<QString, QString> builtinThemeFlags = {
+        { "blue", "us" }, { "yellow", "jp" }, { "blackyellow", "ru" },
+        { "dark", "de" }, { "bright", "fr" },
+        { "neon-glow", "us" }, { "terminal", "ru" }
+    };
     for (int i = 0; i < themes.count(); ++i) {
         ITheme* theme = themes[i];
 
-        m_ui->widgetStyleComboBox->addItem(theme->name(), theme->id());
+        QString flagCode = theme->flagCountry();
+        if (flagCode.isEmpty())
+            flagCode = builtinThemeFlags.value(theme->id());
+        QIcon flagIcon;
+        if (!flagCode.isEmpty())
+            flagIcon = QIcon(QString(":/flags/%1.png").arg(flagCode));
+
+        m_ui->widgetStyleComboBox->addItem(flagIcon, theme->name(), theme->id());
 
         if (!theme->tooltip().isEmpty())
             m_ui->widgetStyleComboBox->setItemData(i, theme->tooltip(), Qt::ToolTipRole);

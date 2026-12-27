@@ -17,5 +17,6 @@
         "HighlightedText": "#000000",
         "fadeColor": "#aeea00",
         "fadeAmount": 0.5
-    }
+    },
+    "flag": "ua"
 }

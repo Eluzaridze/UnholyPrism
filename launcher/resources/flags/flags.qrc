@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RCC>
+    <qresource prefix="/flags">
+        <file>br.png</file>
+        <file>by.png</file>
+        <file>cn.png</file>
+        <file>de.png</file>
+        <file>es.png</file>
+        <file>fr.png</file>
+        <file>gb.png</file>
+        <file>in.png</file>
+        <file>it.png</file>
+        <file>jp.png</file>
+        <file>kr.png</file>
+        <file>kz.png</file>
+        <file>nl.png</file>
+        <file>pl.png</file>
+        <file>pt.png</file>
+        <file>ru.png</file>
+        <file>se.png</file>
+        <file>tr.png</file>
+        <file>ua.png</file>
+        <file>us.png</file>
+    </qresource>
+</RCC>

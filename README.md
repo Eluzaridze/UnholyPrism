@@ -15,7 +15,7 @@ It keeps all the good parts of PrismLauncher and adds offline accounts, custom t
 
 ## Themes
 
-Switch themes in **Settings → Appearance → Application Theme**.
+Switch themes in **Settings → Appearance → Application Theme**. Each theme shows a country flag next to its name; custom themes can set it with the `"flag"` field in `theme.json` (country code, e.g. `"us"`).
 
 **Built-in:** Ocean Blue (default), Yellow, Black+Yellow, System, Dark, Bright + all Qt styles (Fusion, Windows…).
 

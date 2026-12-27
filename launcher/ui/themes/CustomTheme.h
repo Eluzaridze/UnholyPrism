@@ -53,6 +53,7 @@ class CustomTheme : public ITheme {
     double fadeAmount() override;
     QColor fadeColor() override;
     QString qtTheme() override;
+    QString flagCountry() override { return m_flagCountry; }
     LogColors logColorScheme() override { return m_logColors; }
     QStringList searchPaths() override;
 
@@ -67,6 +68,7 @@ class CustomTheme : public ITheme {
     QString m_id;
     QString m_widgets;
     QString m_qssFilePath;
+    QString m_flagCountry;
     LogColors m_logColors;
     /**
      * The tooltip could be defined in the theme json,

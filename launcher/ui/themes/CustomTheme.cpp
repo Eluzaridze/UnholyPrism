@@ -184,6 +184,7 @@ Result<> CustomTheme::read(const QString& path, bool& hasCustomLogColors)
     TRY_INTO(const auto& root, Json::requireObject(path, "Theme JSON file"))
     TRY_INTO(m_name, Json::requireString(root, "name", "Theme name"))
     TRY_INTO(m_widgets, Json::requireString(root, "widgets", "Qt widget theme"))
+    m_flagCountry = root["flag"].toString();
     m_qssFilePath = root["qssFilePath"].toString("themeStyle.css");
 
     auto readColor = [](const QJsonObject& colors, const QString& colorName) -> QColor {

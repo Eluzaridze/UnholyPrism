@@ -17,5 +17,6 @@
         "HighlightedText": "#ffffff",
         "fadeColor": "#1565c0",
         "fadeAmount": 0.5
-    }
+    },
+    "flag": "us"
 }
