@@ -13,6 +13,26 @@ It keeps all the good parts of PrismLauncher and adds offline accounts, custom t
 - Russian localization
 - Custom application icon
 
+## Themes
+
+Switch themes in **Settings → Appearance → Application Theme**.
+
+**Built-in:** Ocean Blue (default), Yellow, Black+Yellow, System, Dark, Bright + all Qt styles (Fusion, Windows…).
+
+**Custom JSON themes (22):** Arctic Light, Crimson Red, Cyberpunk, Ember, Forest Mist, Golden Hour, Graphite, Indigo Night, Lavender Mist, Lime Hacker, Magenta Dream, Matrix Green, Mint Fresh, Mono Chrome, Ocean Deep, Royal Purple, Sakura, Sunset Orange, Synthwave, Teal Ocean, Toxic, Vaporwave
+
+**Custom QSS themes (2):** Neon Glow, Terminal
+
+Full theme files live in [`themes/`](themes/).
+
+### Screenshots
+
+| Ocean Blue | Dark |
+|---|---|
+| ![Ocean Blue theme](docs/screenshots/theme-blue.png) | ![Dark theme](docs/screenshots/theme-black.png) |
+| Crimson Red | Dark + cats |
+| ![Crimson Red theme](docs/screenshots/theme-red.png) | ![Dark theme with cats](docs/screenshots/theme-dark.png) |
+
 ## Quick install (Linux, terminal)
 
 One command — downloads and installs Unholy Prism into your system (`~/.local/bin`, desktop entry and icon included):
