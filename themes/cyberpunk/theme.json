@@ -1,0 +1,21 @@
+{
+    "name": "Cyberpunk",
+    "widgets": "Fusion",
+    "colors": {
+        "Window": "#12001f",
+        "WindowText": "#f5f5f5",
+        "Base": "#1a0030",
+        "AlternateBase": "#240040",
+        "ToolTipBase": "#1a0030",
+        "ToolTipText": "#e0e0e0",
+        "Text": "#e0e0e0",
+        "BrightText": "#00f0ff",
+        "Button": "#2a0045",
+        "ButtonText": "#ff2a6d",
+        "Link": "#00f0ff",
+        "Highlight": "#ff2a6d",
+        "HighlightedText": "#ffffff",
+        "fadeColor": "#ff2a6d",
+        "fadeAmount": 0.5
+    }
+}

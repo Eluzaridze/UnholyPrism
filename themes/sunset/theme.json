@@ -1,0 +1,21 @@
+{
+    "name": "Sunset Orange",
+    "widgets": "Fusion",
+    "colors": {
+        "Window": "#1a0f08",
+        "WindowText": "#ffd9a0",
+        "Base": "#221409",
+        "AlternateBase": "#2a1a0d",
+        "ToolTipBase": "#221409",
+        "ToolTipText": "#ffd9a0",
+        "Text": "#ffd9a0",
+        "BrightText": "#ffb347",
+        "Button": "#2e1c0d",
+        "ButtonText": "#ffb347",
+        "Link": "#ffb347",
+        "Highlight": "#ff7b00",
+        "HighlightedText": "#1a0f08",
+        "fadeColor": "#ff7b00",
+        "fadeAmount": 0.5
+    }
+}

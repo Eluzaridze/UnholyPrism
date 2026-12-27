@@ -1,0 +1,21 @@
+{
+    "name": "Arctic Light",
+    "widgets": "Fusion",
+    "colors": {
+        "Window": "#f0f4f8",
+        "WindowText": "#1a2530",
+        "Base": "#ffffff",
+        "AlternateBase": "#e8eef4",
+        "ToolTipBase": "#ffffff",
+        "ToolTipText": "#1a2530",
+        "Text": "#1a2530",
+        "BrightText": "#0066cc",
+        "Button": "#e8eef4",
+        "ButtonText": "#1a2530",
+        "Link": "#0066cc",
+        "Highlight": "#0066cc",
+        "HighlightedText": "#ffffff",
+        "fadeColor": "#0066cc",
+        "fadeAmount": 0.3
+    }
+}

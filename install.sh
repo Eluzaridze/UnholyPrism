@@ -48,6 +48,13 @@ Terminal=false
 DESKTOP
 curl -fsSL --retry 3 -o "$ICON_DIR/org.unholyprism.UnholyPrism.png" "$ICON_URL"
 
+# Bundled custom themes
+THEMES_DIR="$HOME/.local/share/UnholyPrism/themes"
+for theme in matrix-green cyberpunk sunset royal-purple crimson-red arctic-light; do
+    mkdir -p "$THEMES_DIR/$theme"
+    curl -fsSL --retry 3 -o "$THEMES_DIR/$theme/theme.json" "$BASE_URL/raw/main/themes/$theme/theme.json" || true
+done
+
 # 4. Update caches
 echo "[4/4] Updating caches..."
 update-desktop-database "$DESKTOP_DIR" 2>/dev/null || true

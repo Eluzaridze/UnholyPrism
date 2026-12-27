@@ -1,0 +1,21 @@
+{
+    "name": "Crimson Red",
+    "widgets": "Fusion",
+    "colors": {
+        "Window": "#1a0a0a",
+        "WindowText": "#f2d9d9",
+        "Base": "#220d0d",
+        "AlternateBase": "#2a1010",
+        "ToolTipBase": "#220d0d",
+        "ToolTipText": "#f2d9d9",
+        "Text": "#f2d9d9",
+        "BrightText": "#ff6b6b",
+        "Button": "#2a1010",
+        "ButtonText": "#ff6b6b",
+        "Link": "#ff6b6b",
+        "Highlight": "#c1121f",
+        "HighlightedText": "#ffffff",
+        "fadeColor": "#c1121f",
+        "fadeAmount": 0.5
+    }
+}

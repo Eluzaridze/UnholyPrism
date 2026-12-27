@@ -1,0 +1,21 @@
+{
+    "name": "Royal Purple",
+    "widgets": "Fusion",
+    "colors": {
+        "Window": "#150a1f",
+        "WindowText": "#e6d9f2",
+        "Base": "#1c0f2a",
+        "AlternateBase": "#241536",
+        "ToolTipBase": "#1c0f2a",
+        "ToolTipText": "#e6d9f2",
+        "Text": "#e6d9f2",
+        "BrightText": "#c9a0ff",
+        "Button": "#241536",
+        "ButtonText": "#c9a0ff",
+        "Link": "#c9a0ff",
+        "Highlight": "#8a2be2",
+        "HighlightedText": "#ffffff",
+        "fadeColor": "#8a2be2",
+        "fadeAmount": 0.5
+    }
+}

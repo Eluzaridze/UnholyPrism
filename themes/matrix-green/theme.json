@@ -1,0 +1,21 @@
+{
+    "name": "Matrix Green",
+    "widgets": "Fusion",
+    "colors": {
+        "Window": "#0a0f0a",
+        "WindowText": "#00ff41",
+        "Base": "#0d140d",
+        "AlternateBase": "#111a11",
+        "ToolTipBase": "#0d140d",
+        "ToolTipText": "#00ff41",
+        "Text": "#00ff41",
+        "BrightText": "#7dff9e",
+        "Button": "#102010",
+        "ButtonText": "#00ff41",
+        "Link": "#00ff41",
+        "Highlight": "#00aa33",
+        "HighlightedText": "#000000",
+        "fadeColor": "#00ff41",
+        "fadeAmount": 0.5
+    }
+}
