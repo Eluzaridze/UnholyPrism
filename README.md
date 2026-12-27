@@ -21,6 +21,8 @@ Switch themes in **Settings → Appearance → Application Theme**. Each theme s
 
 **Custom JSON themes (22):** Arctic Light, Crimson Red, Cyberpunk, Ember, Forest Mist, Golden Hour, Graphite, Indigo Night, Lavender Mist, Lime Hacker, Magenta Dream, Matrix Green, Mint Fresh, Mono Chrome, Ocean Deep, Royal Purple, Sakura, Sunset Orange, Synthwave, Teal Ocean, Toxic, Vaporwave
 
+**Flag themes (20):** one per country, colors taken from the national flag — Brazil Flag, Belarus Flag, China Flag, Germany Flag, Spain Flag, France Flag, UK Flag, India Flag, Italy Flag, Japan Flag, South Korea Flag, Kazakhstan Flag, Netherlands Flag, Poland Flag, Portugal Flag, Russia Flag, Sweden Flag, Turkey Flag, Ukraine Flag, USA Flag
+
 **Custom QSS themes (2):** Neon Glow, Terminal
 
 Full theme files live in [`themes/`](themes/).

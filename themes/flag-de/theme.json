@@ -1,0 +1,22 @@
+{
+    "name": "Germany Flag",
+    "widgets": "Fusion",
+    "flag": "de",
+    "colors": {
+        "Window": "#141414",
+        "WindowText": "#ffcf00",
+        "Base": "#232323",
+        "AlternateBase": "#323232",
+        "ToolTipBase": "#232323",
+        "ToolTipText": "#ffcf00",
+        "Text": "#ffcf00",
+        "BrightText": "#ffff14",
+        "Button": "#323232",
+        "ButtonText": "#ffff14",
+        "Link": "#ffff14",
+        "Highlight": "#ffcf00",
+        "HighlightedText": "#000000",
+        "fadeColor": "#ffcf00",
+        "fadeAmount": 0.5
+    }
+}

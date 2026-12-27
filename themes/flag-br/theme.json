@@ -1,0 +1,22 @@
+{
+    "name": "Brazil Flag",
+    "widgets": "Fusion",
+    "flag": "br",
+    "colors": {
+        "Window": "#111928",
+        "WindowText": "#d3c315",
+        "Base": "#202837",
+        "AlternateBase": "#2f3746",
+        "ToolTipBase": "#202837",
+        "ToolTipText": "#d3c315",
+        "Text": "#d3c315",
+        "BrightText": "#ffff31",
+        "Button": "#2f3746",
+        "ButtonText": "#ffff31",
+        "Link": "#ffff31",
+        "Highlight": "#d3c315",
+        "HighlightedText": "#000000",
+        "fadeColor": "#d3c315",
+        "fadeAmount": 0.5
+    }
+}

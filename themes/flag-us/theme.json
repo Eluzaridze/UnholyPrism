@@ -1,0 +1,22 @@
+{
+    "name": "USA Flag",
+    "widgets": "Fusion",
+    "flag": "us",
+    "colors": {
+        "Window": "#1f1228",
+        "WindowText": "#fdfafb",
+        "Base": "#2e2137",
+        "AlternateBase": "#3d3046",
+        "ToolTipBase": "#2e2137",
+        "ToolTipText": "#fdfafb",
+        "Text": "#fdfafb",
+        "BrightText": "#ff3c76",
+        "Button": "#3d3046",
+        "ButtonText": "#ff3c76",
+        "Link": "#ff3c76",
+        "Highlight": "#b41d46",
+        "HighlightedText": "#ffffff",
+        "fadeColor": "#b41d46",
+        "fadeAmount": 0.5
+    }
+}

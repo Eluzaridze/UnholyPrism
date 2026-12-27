@@ -1,0 +1,22 @@
+{
+    "name": "Portugal Flag",
+    "widgets": "Fusion",
+    "flag": "pt",
+    "colors": {
+        "Window": "#530000",
+        "WindowText": "#f0f0f0",
+        "Base": "#620f0f",
+        "AlternateBase": "#711e1e",
+        "ToolTipBase": "#620f0f",
+        "ToolTipText": "#f0f0f0",
+        "Text": "#f0f0f0",
+        "BrightText": "#ff1414",
+        "Button": "#711e1e",
+        "ButtonText": "#ff1414",
+        "Link": "#ff1414",
+        "Highlight": "#ff0000",
+        "HighlightedText": "#ffffff",
+        "fadeColor": "#ff0000",
+        "fadeAmount": 0.5
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "name": "Netherlands Flag",
+    "widgets": "Fusion",
+    "flag": "nl",
+    "colors": {
+        "Window": "#0c1a34",
+        "WindowText": "#f8f5f7",
+        "Base": "#1b2943",
+        "AlternateBase": "#2a3852",
+        "ToolTipBase": "#1b2943",
+        "ToolTipText": "#f8f5f7",
+        "Text": "#f8f5f7",
+        "BrightText": "#ff3b4c",
+        "Button": "#2a3852",
+        "ButtonText": "#ff3b4c",
+        "Link": "#ff3b4c",
+        "Highlight": "#ae1c28",
+        "HighlightedText": "#ffffff",
+        "fadeColor": "#ae1c28",
+        "fadeAmount": 0.5
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "name": "Turkey Flag",
+    "widgets": "Fusion",
+    "flag": "tr",
+    "colors": {
+        "Window": "#4d0106",
+        "WindowText": "#fef3f4",
+        "Base": "#5c1015",
+        "AlternateBase": "#6b1f24",
+        "ToolTipBase": "#5c1015",
+        "ToolTipText": "#fef3f4",
+        "Text": "#fef3f4",
+        "BrightText": "#ff1b2d",
+        "Button": "#6b1f24",
+        "ButtonText": "#ff1b2d",
+        "Link": "#ff1b2d",
+        "Highlight": "#e30512",
+        "HighlightedText": "#ffffff",
+        "fadeColor": "#e30512",
+        "fadeAmount": 0.5
+    }
+}

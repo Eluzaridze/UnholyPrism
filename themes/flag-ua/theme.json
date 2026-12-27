@@ -1,0 +1,22 @@
+{
+    "name": "Ukraine Flag",
+    "widgets": "Fusion",
+    "flag": "ua",
+    "colors": {
+        "Window": "#001e40",
+        "WindowText": "#ffd500",
+        "Base": "#0f2d4f",
+        "AlternateBase": "#1e3c5e",
+        "ToolTipBase": "#0f2d4f",
+        "ToolTipText": "#ffd500",
+        "Text": "#ffd500",
+        "BrightText": "#ffff14",
+        "Button": "#1e3c5e",
+        "ButtonText": "#ffff14",
+        "Link": "#ffff14",
+        "Highlight": "#ffd500",
+        "HighlightedText": "#000000",
+        "fadeColor": "#ffd500",
+        "fadeAmount": 0.5
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "name": "Russia Flag",
+    "widgets": "Fusion",
+    "flag": "ru",
+    "colors": {
+        "Window": "#0f163e",
+        "WindowText": "#ffffff",
+        "Base": "#1e254d",
+        "AlternateBase": "#2d345c",
+        "ToolTipBase": "#1e254d",
+        "ToolTipText": "#ffffff",
+        "Text": "#ffffff",
+        "BrightText": "#ff503e",
+        "Button": "#2d345c",
+        "ButtonText": "#ff503e",
+        "Link": "#ff503e",
+        "Highlight": "#d62b1e",
+        "HighlightedText": "#ffffff",
+        "fadeColor": "#d62b1e",
+        "fadeAmount": 0.5
+    }
+}
