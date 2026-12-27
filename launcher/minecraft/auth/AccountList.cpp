@@ -572,7 +572,8 @@ void AccountList::setListFilePath(QString path, bool autosave)
 bool AccountList::anyAccountIsValid()
 {
     for (auto account : m_accounts) {
-        if (account->ownsMinecraft()) {
+        // Offline accounts can play without Microsoft entitlement (cracked build)
+        if (account->ownsMinecraft() || account->accountType() == AccountType::Offline) {
             return true;
         }
     }
