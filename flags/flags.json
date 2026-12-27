@@ -1,0 +1,102 @@
+{
+  "us": {
+    "name_en": "United States",
+    "name_ru": "США",
+    "file": "us.png"
+  },
+  "ru": {
+    "name_en": "Russia",
+    "name_ru": "Россия",
+    "file": "ru.png"
+  },
+  "gb": {
+    "name_en": "United Kingdom",
+    "name_ru": "Великобритания",
+    "file": "gb.png"
+  },
+  "de": {
+    "name_en": "Germany",
+    "name_ru": "Германия",
+    "file": "de.png"
+  },
+  "fr": {
+    "name_en": "France",
+    "name_ru": "Франция",
+    "file": "fr.png"
+  },
+  "cn": {
+    "name_en": "China",
+    "name_ru": "Китай",
+    "file": "cn.png"
+  },
+  "jp": {
+    "name_en": "Japan",
+    "name_ru": "Япония",
+    "file": "jp.png"
+  },
+  "kr": {
+    "name_en": "South Korea",
+    "name_ru": "Южная Корея",
+    "file": "kr.png"
+  },
+  "in": {
+    "name_en": "India",
+    "name_ru": "Индия",
+    "file": "in.png"
+  },
+  "br": {
+    "name_en": "Brazil",
+    "name_ru": "Бразилия",
+    "file": "br.png"
+  },
+  "it": {
+    "name_en": "Italy",
+    "name_ru": "Италия",
+    "file": "it.png"
+  },
+  "es": {
+    "name_en": "Spain",
+    "name_ru": "Испания",
+    "file": "es.png"
+  },
+  "pl": {
+    "name_en": "Poland",
+    "name_ru": "Польша",
+    "file": "pl.png"
+  },
+  "ua": {
+    "name_en": "Ukraine",
+    "name_ru": "Украина",
+    "file": "ua.png"
+  },
+  "by": {
+    "name_en": "Belarus",
+    "name_ru": "Беларусь",
+    "file": "by.png"
+  },
+  "kz": {
+    "name_en": "Kazakhstan",
+    "name_ru": "Казахстан",
+    "file": "kz.png"
+  },
+  "tr": {
+    "name_en": "Turkey",
+    "name_ru": "Турция",
+    "file": "tr.png"
+  },
+  "nl": {
+    "name_en": "Netherlands",
+    "name_ru": "Нидерланды",
+    "file": "nl.png"
+  },
+  "se": {
+    "name_en": "Sweden",
+    "name_ru": "Швеция",
+    "file": "se.png"
+  },
+  "pt": {
+    "name_en": "Portugal",
+    "name_ru": "Португалия",
+    "file": "pt.png"
+  }
+}

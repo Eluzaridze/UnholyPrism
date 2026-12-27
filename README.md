@@ -111,6 +111,7 @@ The ready executable is built as `build-windows/unholyprism.exe`.
 - `program_info/` — branding, icons, desktop and Metainfo files
 - `cmake/` — build scripts and the MinGW toolchain file
 - `docs/` — additional documentation and migration notes
+- `flags/` — country flag pack (20 flags + `flags.json` manifest) for themes and launcher-wide customization
 
 ## License
 
