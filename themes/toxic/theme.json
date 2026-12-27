@@ -1,0 +1,21 @@
+{
+    "name": "Toxic",
+    "widgets": "Fusion",
+    "colors": {
+        "Window": "#000000",
+        "WindowText": "#ccff00",
+        "Base": "#0a0a0a",
+        "AlternateBase": "#121212",
+        "ToolTipBase": "#0a0a0a",
+        "ToolTipText": "#ccff00",
+        "Text": "#ccff00",
+        "BrightText": "#e6ff4d",
+        "Button": "#121212",
+        "ButtonText": "#ccff00",
+        "Link": "#ccff00",
+        "Highlight": "#aeea00",
+        "HighlightedText": "#000000",
+        "fadeColor": "#aeea00",
+        "fadeAmount": 0.5
+    }
+}

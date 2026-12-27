@@ -1,0 +1,21 @@
+{
+    "name": "Sakura",
+    "widgets": "Fusion",
+    "colors": {
+        "Window": "#fdf2f5",
+        "WindowText": "#4a2530",
+        "Base": "#ffffff",
+        "AlternateBase": "#fbe4ec",
+        "ToolTipBase": "#ffffff",
+        "ToolTipText": "#4a2530",
+        "Text": "#4a2530",
+        "BrightText": "#d63384",
+        "Button": "#fbe4ec",
+        "ButtonText": "#4a2530",
+        "Link": "#d63384",
+        "Highlight": "#ec407a",
+        "HighlightedText": "#ffffff",
+        "fadeColor": "#ec407a",
+        "fadeAmount": 0.3
+    }
+}

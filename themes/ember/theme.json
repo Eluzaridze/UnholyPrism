@@ -1,0 +1,21 @@
+{
+    "name": "Ember",
+    "widgets": "Fusion",
+    "colors": {
+        "Window": "#140806",
+        "WindowText": "#ffd9c0",
+        "Base": "#1c0c08",
+        "AlternateBase": "#26100b",
+        "ToolTipBase": "#1c0c08",
+        "ToolTipText": "#ffd9c0",
+        "Text": "#ffd9c0",
+        "BrightText": "#ff8a65",
+        "Button": "#26100b",
+        "ButtonText": "#ff8a65",
+        "Link": "#ff8a65",
+        "Highlight": "#e64a19",
+        "HighlightedText": "#ffffff",
+        "fadeColor": "#e64a19",
+        "fadeAmount": 0.5
+    }
+}

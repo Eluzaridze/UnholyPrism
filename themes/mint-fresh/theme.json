@@ -1,0 +1,21 @@
+{
+    "name": "Mint Fresh",
+    "widgets": "Fusion",
+    "colors": {
+        "Window": "#eefaf4",
+        "WindowText": "#143328",
+        "Base": "#ffffff",
+        "AlternateBase": "#dff5ea",
+        "ToolTipBase": "#ffffff",
+        "ToolTipText": "#143328",
+        "Text": "#143328",
+        "BrightText": "#00796b",
+        "Button": "#dff5ea",
+        "ButtonText": "#143328",
+        "Link": "#00796b",
+        "Highlight": "#00897b",
+        "HighlightedText": "#ffffff",
+        "fadeColor": "#00897b",
+        "fadeAmount": 0.3
+    }
+}

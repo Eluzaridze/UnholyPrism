@@ -1,0 +1,21 @@
+{
+    "name": "Ocean Deep",
+    "widgets": "Fusion",
+    "colors": {
+        "Window": "#061426",
+        "WindowText": "#c0d8f0",
+        "Base": "#0a1c33",
+        "AlternateBase": "#0e2440",
+        "ToolTipBase": "#0a1c33",
+        "ToolTipText": "#c0d8f0",
+        "Text": "#c0d8f0",
+        "BrightText": "#64b5f6",
+        "Button": "#0e2440",
+        "ButtonText": "#64b5f6",
+        "Link": "#64b5f6",
+        "Highlight": "#1565c0",
+        "HighlightedText": "#ffffff",
+        "fadeColor": "#1565c0",
+        "fadeAmount": 0.5
+    }
+}

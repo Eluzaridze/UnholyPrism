@@ -1,0 +1,21 @@
+{
+    "name": "Graphite",
+    "widgets": "Fusion",
+    "colors": {
+        "Window": "#17181a",
+        "WindowText": "#e0e0e0",
+        "Base": "#1f2124",
+        "AlternateBase": "#282b30",
+        "ToolTipBase": "#1f2124",
+        "ToolTipText": "#e0e0e0",
+        "Text": "#e0e0e0",
+        "BrightText": "#ffb74d",
+        "Button": "#282b30",
+        "ButtonText": "#ffb74d",
+        "Link": "#ffb74d",
+        "Highlight": "#ef6c00",
+        "HighlightedText": "#ffffff",
+        "fadeColor": "#ef6c00",
+        "fadeAmount": 0.5
+    }
+}

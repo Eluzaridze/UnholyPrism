@@ -1,0 +1,21 @@
+{
+    "name": "Teal Ocean",
+    "widgets": "Fusion",
+    "colors": {
+        "Window": "#06181c",
+        "WindowText": "#d0f0f0",
+        "Base": "#0a2228",
+        "AlternateBase": "#0e2c33",
+        "ToolTipBase": "#0a2228",
+        "ToolTipText": "#d0f0f0",
+        "Text": "#d0f0f0",
+        "BrightText": "#4fd8d8",
+        "Button": "#0e2c33",
+        "ButtonText": "#4fd8d8",
+        "Link": "#4fd8d8",
+        "Highlight": "#0e7490",
+        "HighlightedText": "#ffffff",
+        "fadeColor": "#0e7490",
+        "fadeAmount": 0.5
+    }
+}

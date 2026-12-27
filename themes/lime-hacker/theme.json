@@ -1,0 +1,21 @@
+{
+    "name": "Lime Hacker",
+    "widgets": "Fusion",
+    "colors": {
+        "Window": "#0a0f05",
+        "WindowText": "#d4ff7a",
+        "Base": "#101a08",
+        "AlternateBase": "#16220c",
+        "ToolTipBase": "#101a08",
+        "ToolTipText": "#d4ff7a",
+        "Text": "#d4ff7a",
+        "BrightText": "#b4ff39",
+        "Button": "#16220c",
+        "ButtonText": "#b4ff39",
+        "Link": "#b4ff39",
+        "Highlight": "#7cb342",
+        "HighlightedText": "#0a0f05",
+        "fadeColor": "#7cb342",
+        "fadeAmount": 0.5
+    }
+}

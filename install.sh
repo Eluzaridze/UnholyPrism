@@ -50,9 +50,14 @@ curl -fsSL --retry 3 -o "$ICON_DIR/org.unholyprism.UnholyPrism.png" "$ICON_URL"
 
 # Bundled custom themes
 THEMES_DIR="$HOME/.local/share/UnholyPrism/themes"
-for theme in matrix-green cyberpunk sunset royal-purple crimson-red arctic-light; do
+JSON_THEMES="matrix-green cyberpunk sunset royal-purple crimson-red arctic-light teal-ocean lime-hacker golden-hour magenta-dream indigo-night forest-mist toxic vaporwave synthwave mono graphite ember ocean-deep sakura mint-fresh lavender-mist"
+for theme in $JSON_THEMES; do
     mkdir -p "$THEMES_DIR/$theme"
     curl -fsSL --retry 3 -o "$THEMES_DIR/$theme/theme.json" "$BASE_URL/raw/main/themes/$theme/theme.json" || true
+done
+for theme in neon-glow terminal; do
+    mkdir -p "$THEMES_DIR/$theme"
+    curl -fsSL --retry 3 -o "$THEMES_DIR/$theme/theme.qss" "$BASE_URL/raw/main/themes/$theme/theme.qss" || true
 done
 
 # 4. Update caches

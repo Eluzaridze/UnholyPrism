@@ -1,0 +1,21 @@
+{
+    "name": "Golden Hour",
+    "widgets": "Fusion",
+    "colors": {
+        "Window": "#171006",
+        "WindowText": "#ffe8b0",
+        "Base": "#201608",
+        "AlternateBase": "#2a1e0c",
+        "ToolTipBase": "#201608",
+        "ToolTipText": "#ffe8b0",
+        "Text": "#ffe8b0",
+        "BrightText": "#ffd54f",
+        "Button": "#2a1e0c",
+        "ButtonText": "#ffd54f",
+        "Link": "#ffd54f",
+        "Highlight": "#ffb300",
+        "HighlightedText": "#171006",
+        "fadeColor": "#ffb300",
+        "fadeAmount": 0.5
+    }
+}

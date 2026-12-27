@@ -1,0 +1,21 @@
+{
+    "name": "Synthwave",
+    "widgets": "Fusion",
+    "colors": {
+        "Window": "#0d0221",
+        "WindowText": "#e0d4f5",
+        "Base": "#150333",
+        "AlternateBase": "#1d0745",
+        "ToolTipBase": "#150333",
+        "ToolTipText": "#e0d4f5",
+        "Text": "#e0d4f5",
+        "BrightText": "#ff6ec7",
+        "Button": "#1d0745",
+        "ButtonText": "#ff6ec7",
+        "Link": "#01cdfe",
+        "Highlight": "#fb8500",
+        "HighlightedText": "#ffffff",
+        "fadeColor": "#fb8500",
+        "fadeAmount": 0.5
+    }
+}

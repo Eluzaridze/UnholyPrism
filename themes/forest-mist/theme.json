@@ -1,0 +1,21 @@
+{
+    "name": "Forest Mist",
+    "widgets": "Fusion",
+    "colors": {
+        "Window": "#0c130e",
+        "WindowText": "#d8e8d8",
+        "Base": "#121a14",
+        "AlternateBase": "#18231b",
+        "ToolTipBase": "#121a14",
+        "ToolTipText": "#d8e8d8",
+        "Text": "#d8e8d8",
+        "BrightText": "#a5d6a7",
+        "Button": "#18231b",
+        "ButtonText": "#a5d6a7",
+        "Link": "#a5d6a7",
+        "Highlight": "#558b2f",
+        "HighlightedText": "#ffffff",
+        "fadeColor": "#558b2f",
+        "fadeAmount": 0.5
+    }
+}

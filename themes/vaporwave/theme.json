@@ -1,0 +1,21 @@
+{
+    "name": "Vaporwave",
+    "widgets": "Fusion",
+    "colors": {
+        "Window": "#1a1030",
+        "WindowText": "#f0d9ff",
+        "Base": "#241640",
+        "AlternateBase": "#2e1c50",
+        "ToolTipBase": "#241640",
+        "ToolTipText": "#f0d9ff",
+        "Text": "#f0d9ff",
+        "BrightText": "#ff9de2",
+        "Button": "#2e1c50",
+        "ButtonText": "#ff9de2",
+        "Link": "#01cdfe",
+        "Highlight": "#ff71ce",
+        "HighlightedText": "#1a1030",
+        "fadeColor": "#ff71ce",
+        "fadeAmount": 0.5
+    }
+}

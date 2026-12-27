@@ -1,0 +1,25 @@
+QWidget {
+    background-color: #000000;
+    color: #33ff33;
+}
+QPushButton {
+    background-color: #0a0a0a;
+    border: 1px solid #33ff33;
+    border-radius: 4px;
+    padding: 5px;
+}
+QPushButton:hover {
+    background-color: #33ff33;
+    color: #000000;
+}
+QLineEdit, QTextEdit, QPlainTextEdit, QTreeView, QListView, QTableView {
+    background-color: #0a0a0a;
+    border: 1px solid #33ff33;
+    selection-background-color: #33ff33;
+    selection-color: #000000;
+}
+QHeaderView::section {
+    background-color: #0a0a0a;
+    color: #33ff33;
+    border: 1px solid #33ff33;
+}

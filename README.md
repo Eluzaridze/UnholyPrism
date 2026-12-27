@@ -7,7 +7,7 @@ It keeps all the good parts of PrismLauncher and adds offline accounts, custom t
 ## Features
 
 - **Offline Minecraft accounts** — no mandatory Microsoft login, play with a local profile
-- **Custom themes**: Ocean Blue (default), Yellow, Black+Yellow, Matrix Green, Cyberpunk, Sunset Orange, Royal Purple, Crimson Red, Arctic Light — switch them in **Settings → Appearance → Application Theme**. Your own themes can be added as folders with `theme.json` in `~/.local/share/UnholyPrism/themes/`
+- **24 custom themes** to choose from (Ocean Blue default, Yellow, Black+Yellow, Matrix Green, Cyberpunk, Vaporwave, and many more) — switch them in **Settings → Appearance → Application Theme**. Your own themes can be added as folders with `theme.json` or `.qss` files in `~/.local/share/UnholyPrism/themes/`
 - **Cats on the home screen** (catpacks)
 - Download Minecraft and Java versions directly from the launcher
 - Russian localization

@@ -1,0 +1,21 @@
+{
+    "name": "Lavender Mist",
+    "widgets": "Fusion",
+    "colors": {
+        "Window": "#f4f0fa",
+        "WindowText": "#2a1f3d",
+        "Base": "#ffffff",
+        "AlternateBase": "#e9e0f5",
+        "ToolTipBase": "#ffffff",
+        "ToolTipText": "#2a1f3d",
+        "Text": "#2a1f3d",
+        "BrightText": "#7e57c2",
+        "Button": "#e9e0f5",
+        "ButtonText": "#2a1f3d",
+        "Link": "#7e57c2",
+        "Highlight": "#7e57c2",
+        "HighlightedText": "#ffffff",
+        "fadeColor": "#7e57c2",
+        "fadeAmount": 0.3
+    }
+}

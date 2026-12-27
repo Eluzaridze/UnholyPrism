@@ -1,0 +1,21 @@
+{
+    "name": "Magenta Dream",
+    "widgets": "Fusion",
+    "colors": {
+        "Window": "#170818",
+        "WindowText": "#f5d0f0",
+        "Base": "#200a20",
+        "AlternateBase": "#2a0e2a",
+        "ToolTipBase": "#200a20",
+        "ToolTipText": "#f5d0f0",
+        "Text": "#f5d0f0",
+        "BrightText": "#ff6ec7",
+        "Button": "#2a0e2a",
+        "ButtonText": "#ff6ec7",
+        "Link": "#ff6ec7",
+        "Highlight": "#d63384",
+        "HighlightedText": "#ffffff",
+        "fadeColor": "#d63384",
+        "fadeAmount": 0.5
+    }
+}

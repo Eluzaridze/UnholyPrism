@@ -1,0 +1,21 @@
+{
+    "name": "Mono Chrome",
+    "widgets": "Fusion",
+    "colors": {
+        "Window": "#141414",
+        "WindowText": "#e0e0e0",
+        "Base": "#1c1c1c",
+        "AlternateBase": "#242424",
+        "ToolTipBase": "#1c1c1c",
+        "ToolTipText": "#e0e0e0",
+        "Text": "#e0e0e0",
+        "BrightText": "#ffffff",
+        "Button": "#242424",
+        "ButtonText": "#e0e0e0",
+        "Link": "#bdbdbd",
+        "Highlight": "#616161",
+        "HighlightedText": "#ffffff",
+        "fadeColor": "#616161",
+        "fadeAmount": 0.5
+    }
+}

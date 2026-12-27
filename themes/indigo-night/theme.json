@@ -1,0 +1,21 @@
+{
+    "name": "Indigo Night",
+    "widgets": "Fusion",
+    "colors": {
+        "Window": "#0a0a1f",
+        "WindowText": "#d0d0f5",
+        "Base": "#101028",
+        "AlternateBase": "#161636",
+        "ToolTipBase": "#101028",
+        "ToolTipText": "#d0d0f5",
+        "Text": "#d0d0f5",
+        "BrightText": "#8c9eff",
+        "Button": "#161636",
+        "ButtonText": "#8c9eff",
+        "Link": "#8c9eff",
+        "Highlight": "#3f51b5",
+        "HighlightedText": "#ffffff",
+        "fadeColor": "#3f51b5",
+        "fadeAmount": 0.5
+    }
+}
