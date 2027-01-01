@@ -108,8 +108,6 @@ void AppearanceWidget::applySettings()
         settings->set("TheCat", false);
     }
     settings->set("CatOpacity", m_ui->catOpacitySlider->value());
-    auto catFit = m_ui->catFitComboBox->currentIndex();
-    settings->set("CatFit", catFit == 0 ? "fit" : catFit == 1 ? "fill" : "strech");
 }
 
 void AppearanceWidget::loadSettings()
@@ -128,9 +126,6 @@ void AppearanceWidget::loadSettings()
 
     m_ui->enableCatCheckBox->setChecked(settings->get("EnableCat").toBool());
     m_ui->catOpacitySlider->setValue(settings->get("CatOpacity").toInt());
-
-    auto catFit = settings->get("CatFit").toString();
-    m_ui->catFitComboBox->setCurrentIndex(catFit == "fit" ? 0 : catFit == "fill" ? 1 : 2);
 }
 
 void AppearanceWidget::retranslateUi()
@@ -213,23 +208,10 @@ void AppearanceWidget::loadThemeSettings()
 
     const QString currentTheme = settings->get("ApplicationTheme").toString();
     auto themes = APPLICATION->themeManager()->getValidApplicationThemes();
-    // Country flag for built-in and QSS themes (custom JSON themes set "flag" in theme.json)
-    static const QHash<QString, QString> builtinThemeFlags = {
-        { "blue", "us" }, { "yellow", "jp" }, { "blackyellow", "ru" },
-        { "dark", "de" }, { "bright", "fr" },
-        { "neon-glow", "us" }, { "terminal", "ru" }
-    };
     for (int i = 0; i < themes.count(); ++i) {
         ITheme* theme = themes[i];
 
-        QString flagCode = theme->flagCountry();
-        if (flagCode.isEmpty())
-            flagCode = builtinThemeFlags.value(theme->id());
-        QIcon flagIcon;
-        if (!flagCode.isEmpty())
-            flagIcon = QIcon(QString(":/flags/%1.png").arg(flagCode));
-
-        m_ui->widgetStyleComboBox->addItem(flagIcon, theme->name(), theme->id());
+        m_ui->widgetStyleComboBox->addItem(theme->name(), theme->id());
 
         if (!theme->tooltip().isEmpty())
             m_ui->widgetStyleComboBox->setItemData(i, theme->tooltip(), Qt::ToolTipRole);

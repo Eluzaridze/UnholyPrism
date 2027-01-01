@@ -60,14 +60,6 @@ for theme in neon-glow terminal; do
     curl -fsSL --retry 3 -o "$THEMES_DIR/$theme/theme.qss" "$BASE_URL/raw/main/themes/$theme/theme.qss" || true
 done
 
-# Country flags pack (launcher-wide customization)
-FLAGS_DIR="$HOME/.local/share/UnholyPrism/flags"
-mkdir -p "$FLAGS_DIR"
-for code in us ru gb de fr cn jp kr in br it es pl ua by kz tr nl se pt; do
-    curl -fsSL --retry 3 -o "$FLAGS_DIR/$code.png" "$BASE_URL/raw/main/flags/$code.png" || true
-done
-curl -fsSL --retry 3 -o "$FLAGS_DIR/flags.json" "$BASE_URL/raw/main/flags/flags.json" || true
-
 # 4. Update caches
 echo "[4/4] Updating caches..."
 update-desktop-database "$DESKTOP_DIR" 2>/dev/null || true

@@ -15,13 +15,11 @@ It keeps all the good parts of PrismLauncher and adds offline accounts, custom t
 
 ## Themes
 
-Switch themes in **Settings → Appearance → Application Theme**. Each theme shows a country flag next to its name; custom themes can set it with the `"flag"` field in `theme.json` (country code, e.g. `"us"`).
+Switch themes in **Settings → Appearance → Application Theme**.
 
 **Built-in:** Ocean Blue (default), Yellow, Black+Yellow, System, Dark, Bright + all Qt styles (Fusion, Windows…).
 
 **Custom JSON themes (22):** Arctic Light, Crimson Red, Cyberpunk, Ember, Forest Mist, Golden Hour, Graphite, Indigo Night, Lavender Mist, Lime Hacker, Magenta Dream, Matrix Green, Mint Fresh, Mono Chrome, Ocean Deep, Royal Purple, Sakura, Sunset Orange, Synthwave, Teal Ocean, Toxic, Vaporwave
-
-**Flag themes (20):** one per country, colors taken from the national flag — Brazil Flag, Belarus Flag, China Flag, Germany Flag, Spain Flag, France Flag, UK Flag, India Flag, Italy Flag, Japan Flag, South Korea Flag, Kazakhstan Flag, Netherlands Flag, Poland Flag, Portugal Flag, Russia Flag, Sweden Flag, Turkey Flag, Ukraine Flag, USA Flag
 
 **Custom QSS themes (2):** Neon Glow, Terminal
 
@@ -113,7 +111,6 @@ The ready executable is built as `build-windows/unholyprism.exe`.
 - `program_info/` — branding, icons, desktop and Metainfo files
 - `cmake/` — build scripts and the MinGW toolchain file
 - `docs/` — additional documentation and migration notes
-- `flags/` — country flag pack (20 flags + `flags.json` manifest) for themes and launcher-wide customization
 
 ## License
 

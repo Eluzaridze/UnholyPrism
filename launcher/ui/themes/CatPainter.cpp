@@ -45,21 +45,14 @@ void CatPainter::paint(QPainter* painter, const QRect& viewport)
         frame = m_movie->currentPixmap();
     }
 
-    auto fit = APPLICATION->settings()->get("CatFit").toString();
     painter->setOpacity(APPLICATION->settings()->get("CatOpacity").toFloat() / 100);
     int widWidth = viewport.width();
     int widHeight = viewport.height();
-    auto aspectMode = Qt::IgnoreAspectRatio;
-    if (fit == "fill") {
-        aspectMode = Qt::KeepAspectRatio;
-    } else if (fit == "fit") {
-        aspectMode = Qt::KeepAspectRatio;
-        if (frame.width() < widWidth)
-            widWidth = frame.width();
-        if (frame.height() < widHeight)
-            widHeight = frame.height();
-    }
-    auto pixmap = frame.scaled(widWidth, widHeight, aspectMode, Qt::SmoothTransformation);
+    if (frame.width() < widWidth)
+        widWidth = frame.width();
+    if (frame.height() < widHeight)
+        widHeight = frame.height();
+    auto pixmap = frame.scaled(widWidth, widHeight, Qt::KeepAspectRatio, Qt::SmoothTransformation);
     QRect rectOfPixmap = pixmap.rect();
     rectOfPixmap.moveBottomRight(viewport.bottomRight());
     painter->drawPixmap(rectOfPixmap.topLeft(), pixmap);

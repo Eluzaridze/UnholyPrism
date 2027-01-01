@@ -19,4 +19,7 @@ if [ -d "$BUNDLED" ]; then
 fi
 
 export UNHOLYPRISM_DATA_DIR="$DATA_DIR"
+export LD_LIBRARY_PATH="$APPDIR/usr/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+export QT_PLUGIN_PATH="$APPDIR/usr/plugins${QT_PLUGIN_PATH:+:$QT_PLUGIN_PATH}"
+export QT_QPA_PLATFORM_PLUGIN_PATH="$APPDIR/usr/plugins/platforms"
 exec "$APPDIR/usr/bin/unholyprism-bin" "$@"

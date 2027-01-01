@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build self-contained UnholyPrism Windows and AppImage packages.
 
-Themes, catpacks and flags are read from a local UnholyPrism data directory and
+Themes and catpacks are read from a local UnholyPrism data directory and
 embedded in the packages. No personal configuration, instances or accounts are
 included.
 """
@@ -15,7 +15,7 @@ import subprocess
 import tempfile
 
 MAGIC = b"UPARCH1\0"
-DATA_DIRS = ("themes", "catpacks", "flags")
+DATA_DIRS = ("themes", "catpacks")
 SCRIPT_DIR = Path(__file__).resolve().parent
 
 
@@ -149,6 +149,10 @@ def make_appimage(args):
         app_run.chmod(0o755)
 
         bundled = root / "usr/share/unholyprism"
+        for name in (*DATA_DIRS, "flags"):
+            old = bundled / name
+            if old.exists():
+                shutil.rmtree(old)
         for name in DATA_DIRS:
             source = data_dir / name
             if source.is_dir():
