@@ -86,6 +86,7 @@ def windows_runtime_files(real_binary, msys2_bin, qt_plugins):
 def make_windows(args):
     data_dir = Path(args.data_dir).expanduser().resolve()
     real_binary = Path(args.windows_binary).expanduser().resolve()
+    jars_dir = Path(args.jars_dir).expanduser().resolve()
     output = Path(args.output).expanduser().resolve()
     output.parent.mkdir(parents=True, exist_ok=True)
 
@@ -101,6 +102,8 @@ def make_windows(args):
 
         entries = [("unholyprism.exe", stripped)]
         entries.extend(windows_runtime_files(stripped, args.msys2_bin, args.qt_plugins))
+        for jar in sorted(jars_dir.glob("*.jar")):
+            entries.append((f"jars/{jar.name}", jar))
         entries.extend((f"data/{name}", path) for name, path in data_files(data_dir))
 
         archive = bytearray(struct.pack("<I", len(entries)))
@@ -125,6 +128,7 @@ def make_appimage(args):
     tool = Path(args.appimagetool).expanduser().resolve()
     native = Path(args.native_binary).expanduser().resolve()
     data_dir = Path(args.data_dir).expanduser().resolve()
+    jars_dir = Path(args.jars_dir).expanduser().resolve()
     output = Path(args.output).expanduser().resolve()
     output.parent.mkdir(parents=True, exist_ok=True)
     base.chmod(base.stat().st_mode | 0o111)
@@ -147,6 +151,13 @@ def make_appimage(args):
         (root / "usr/bin/unholyprism-bin").chmod(0o755)
         shutil.copy2(SCRIPT_DIR / "app-run.sh", app_run)
         app_run.chmod(0o755)
+
+        jar_dest = root / "usr/share/UnholyPrism"
+        if jar_dest.exists():
+            shutil.rmtree(jar_dest)
+        jar_dest.mkdir(parents=True, exist_ok=True)
+        for jar in sorted(jars_dir.glob("*.jar")):
+            shutil.copy2(jar, jar_dest / jar.name)
 
         bundled = root / "usr/share/unholyprism"
         for name in (*DATA_DIRS, "flags"):
@@ -173,6 +184,7 @@ def main():
     windows = sub.add_parser("windows")
     windows.add_argument("--windows-binary", required=True)
     windows.add_argument("--data-dir", required=True)
+    windows.add_argument("--jars-dir", required=True)
     windows.add_argument("--output", required=True)
     windows.add_argument("--msys2-bin", default=str(Path.home() / "msys2/mingw64/bin"))
     windows.add_argument("--qt-plugins", default=str(Path.home() / "msys2/mingw64/share/qt6/plugins"))
@@ -184,6 +196,7 @@ def main():
     appimage.add_argument("--appimagetool", required=True)
     appimage.add_argument("--native-binary", required=True)
     appimage.add_argument("--data-dir", required=True)
+    appimage.add_argument("--jars-dir", required=True)
     appimage.add_argument("--output", required=True)
     appimage.add_argument("--work-dir", default=".")
     appimage.set_defaults(function=make_appimage)

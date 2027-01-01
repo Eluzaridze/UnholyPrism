@@ -1,5 +1,5 @@
 #!/bin/sh
-# AppImage entry point: install bundled themes/catpacks/flags on first use,
+# AppImage entry point: install bundled themes/catpacks on first use,
 # then start the real launcher with the normal UnholyPrism data directory.
 set -e
 
@@ -9,7 +9,7 @@ BUNDLED="$APPDIR/usr/share/unholyprism"
 
 if [ -d "$BUNDLED" ]; then
     mkdir -p "$DATA_DIR"
-    for name in themes catpacks flags; do
+    for name in themes catpacks; do
         if [ -d "$BUNDLED/$name" ]; then
             mkdir -p "$DATA_DIR/$name"
             # Never overwrite files the user already has; add only missing ones.
